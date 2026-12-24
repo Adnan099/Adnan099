@@ -1,84 +1,113 @@
 <div align="center">
 
-# Adnan Sadif
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · adnan099</sub></p>
+<h1>adnan099</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-**Computer Science Student · Software Developer · Builder in Public**
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&pause=1000&color=89B4FA&center=true&vCenter=true&width=650&lines=Learning.+Building.+Improving.;C%2B%2B+%7C+C%23+%7C+Python+%7C+JavaScript;Turning+ideas+into+working+software.)](https://git.io/typing-svg)
-
+<p><a href="https://github.com/adnan099">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/209190538?v=4" width="180" alt="adnan099 GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
 
-## About
+<h2>What teams can evaluate quickly</h2>
 
-I am a Computer Science student from Bangladesh who enjoys understanding how systems work and turning ideas into practical projects.
-
-- Currently strengthening my C# and software development fundamentals
-- Exploring C++, Python, JavaScript, Linux, and desktop application development
-- Interested in clean code, problem solving, biology, comics, and continuous learning
-- Open to learning opportunities, collaboration, and meaningful student projects
-
-## Tech Stack
-
-<div align="center">
-
-![C](https://img.shields.io/badge/C-0A192F?style=for-the-badge&logo=c&logoColor=A8B9CC)
-![C++](https://img.shields.io/badge/C++-0A192F?style=for-the-badge&logo=cplusplus&logoColor=7DB3F0)
-![C#](https://img.shields.io/badge/C%23-0A192F?style=for-the-badge&logo=csharp&logoColor=9B72CF)
-![Python](https://img.shields.io/badge/Python-0A192F?style=for-the-badge&logo=python&logoColor=FFD43B)
-![JavaScript](https://img.shields.io/badge/JavaScript-0A192F?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![Linux](https://img.shields.io/badge/Linux-0A192F?style=for-the-badge&logo=linux&logoColor=FCC624)
-![Adobe Illustrator](https://img.shields.io/badge/Illustrator-0A192F?style=for-the-badge&logo=adobeillustrator&logoColor=FF9A00)
-![Photoshop](https://img.shields.io/badge/Photoshop-0A192F?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF)
-
-</div>
-
-## Featured Projects
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/Adnan099/everglow-village">Everglow Village</a></h3>
-      A JavaScript project showcasing interactive web development and creative design.
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/Adnan099/sageotterv2">SageOtter v2</a></h3>
-      A JavaScript application focused on iterating and improving a working software concept.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3><a href="https://github.com/Adnan099/Leet">LeetCode Solutions</a></h3>
-      A collection of coding interview problems and solutions developed with C++.
-    </td>
-    <td width="50%">
-      <h3><a href="https://github.com/Adnan099/code-scrap">Code Scrap</a></h3>
-      A C++ repository for experiments, exercises, and reusable problem-solving code.
-    </td>
-  </tr>
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · PLpgSQL · CSS</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>3 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>4 contributions · 2 active days</p></td>
+</tr>
 </table>
 
-## GitHub Activity
+<p><sub>Building useful software and sharing the work in public.</sub></p>
 
-<div align="center">
+<h2>Proof at a glance</h2>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Adnan099&show_icons=true&hide_border=true&theme=tokyonight&include_all_commits=true&rank_icon=github" alt="Adnan099's GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adnan099&layout=compact&hide_border=true&theme=tokyonight&langs_count=8" alt="Most used languages" />
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>3</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>4</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>1</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Adnan099&theme=tokyonight&hide_border=true&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=adnan099&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209190538%3Fv%3D4&amp;v=recruiter-stats-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=adnan099&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209190538%3Fv%3D4&amp;v=recruiter-stats-1&amp;mode=dark" width="100%" alt="adnan099 GitHub proof metrics" />
+</picture>
+</p>
 
-</div>
+<h2>Selected work</h2>
 
-## Connect
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=adnan099&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209190538%3Fv%3D4&amp;repos=adnan099%2Feverglow-village%2Cadnan099%2Fsageotterv2%2Cadnan099%2FAdnan099&amp;v=recruiter-projects-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=adnan099&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209190538%3Fv%3D4&amp;repos=adnan099%2Feverglow-village%2Cadnan099%2Fsageotterv2%2Cadnan099%2FAdnan099&amp;v=recruiter-projects-1&amp;mode=dark" width="100%" alt="adnan099 selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/Adnan099/everglow-village">everglow-village</a></h3>
+<p>Everglow Village</p>
+<p><sub>JavaScript · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/Adnan099/everglow-village">Read the repository →</a></p>
+</td>
+</tr>
+</table>
 
-<div align="center">
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/Adnan099/sageotterv2">sageotterv2</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Adnan099/Adnan099">Adnan099</a></h3><p>A selected public project.</p><p><sub>Open source · ⭐ 0</sub></p></td>
+</tr>
+</table>
 
-[![Email](https://img.shields.io/badge/Email-adnansadif23%40gmail.com-0A192F?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:adnansadif23@gmail.com)
-[![Facebook](https://img.shields.io/badge/Facebook-Adnan_Sadif-0A192F?style=for-the-badge&logo=facebook&logoColor=1877F2)](https://www.facebook.com/adnan.sadif.2025)
+<h2>Technical toolkit</h2>
 
-</div>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=adnan099&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209190538%3Fv%3D4&amp;v=recruiter-stack-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=adnan099&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209190538%3Fv%3D4&amp;v=recruiter-stack-1&amp;mode=dark" width="100%" alt="adnan099 technology stack" />
+</picture>
+</p>
 
-<div align="center">
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>JavaScript</strong><br /><sub>83% of public code</sub></td>
+<td width="25%" align="center"><strong>PLpgSQL</strong><br /><sub>9% of public code</sub></td>
+<td width="25%" align="center"><strong>CSS</strong><br /><sub>6% of public code</sub></td>
+<td width="25%" align="center"><strong>HTML</strong><br /><sub>2% of public code</sub></td>
+</tr>
+</table>
 
-![Profile views](https://komarev.com/ghpvc/?username=Adnan099&style=for-the-badge&color=89b4fa&label=PROFILE+VIEWS)
+<h2>Consistency signal</h2>
 
-</div>
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=adnan099&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209190538%3Fv%3D4&amp;v=recruiter-heatmap-1&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=adnan099&amp;theme=github-dark&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F209190538%3Fv%3D4&amp;v=recruiter-heatmap-1&amp;mode=dark" width="100%" alt="adnan099 contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/adnan099">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>adnan099 · recruiter-ready profile generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
